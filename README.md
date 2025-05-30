@@ -52,7 +52,7 @@ Se você tiver dúvidas ou sugestões, entre em contato:
 
 ## 🎥 Demonstração
 
-Você pode conferir a aplicação em funcionamento [aqui](https://tederr.github.io/Pokedex/).
+Você pode conferir a aplicação em funcionamento [aqui](https://joao-pedro-santos-silva.github.io/Pokedex/).
 
 ---
 
