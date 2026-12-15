@@ -43,7 +43,7 @@ Se desejar contribuir, siga estes passos:
 
 Se você tiver dúvidas ou sugestões, entre em contato:
 
-- **Email**: joaopedrossilva222@gmail.com 
+- **Email**: joaopedrossilva222@gmail.com
 - **GitHub**: [Joaopedrosssilva](https://github.com/Joaopedrosssilva)
 - **LinkedIn**: [João Pedro](https://www.linkedin.com/in/joaopedrossilvaa)
 
