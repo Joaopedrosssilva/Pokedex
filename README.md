@@ -43,16 +43,16 @@ Se desejar contribuir, siga estes passos:
 
 Se você tiver dúvidas ou sugestões, entre em contato:
 
-- **Email**: joaopedrosantossilva1@outlook.com
-- **GitHub**: [Tederr](https://github.com/Tederr)
-- **LinkedIn**: [João Pedro](https://www.linkedin.com/in/joão-pedro-santos-395a90334/)
+- **Email**: joaopedrossilva222@gmail.com 
+- **GitHub**: [Joaopedrosssilva](https://github.com/Joaopedrosssilva)
+- **LinkedIn**: [João Pedro](https://www.linkedin.com/in/joaopedrossilvaa)
 
 
 ---
 
 ## 🎥 Demonstração
 
-Você pode conferir a aplicação em funcionamento [aqui](https://joao-pedro-santos-silva.github.io/Pokedex/).
+Você pode conferir a aplicação em funcionamento [aqui](https://joaopedrosssilva.github.io/Pokedex/).
 
 ---
 
